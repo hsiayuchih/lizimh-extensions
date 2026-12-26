@@ -52,10 +52,6 @@ https://raw.githubusercontent.com/hsiayuchih/lizimh-extensions/main/index.min.js
 - 登录凭据只发送到栗子官方 HTTPS API 入口，不经过本仓库或第三方服务器。
 - 本仓库不收集、不上传任何账号或阅读数据。
 
-## 更新记录
-
-详见 [CHANGELOG.md](CHANGELOG.md)。
-
 ## 免责声明
 
 - 本项目仅供技术学习、个人使用与兼容性研究，不托管任何漫画图片或内容。
